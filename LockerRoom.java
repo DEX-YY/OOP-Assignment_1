@@ -1,7 +1,6 @@
 public class LockerRoom {
     private Locker[] lockers;
     private int count;
-
     public LockerRoom(int capacity) {
         if (capacity < 1) {
             throw new IllegalArgumentException("the number of lockers must be 1 or more");
@@ -13,7 +12,7 @@ public class LockerRoom {
         if (count == lockers.length) {
             throw new IllegalArgumentException("the locker room is full");
         }
-        lockers[count] = new Locker(count + 1, size); // may throw, then count is not changed
+        lockers[count] = new Locker(count + 1, size);
         count++;
     }
     public Locker put(Student student) {
